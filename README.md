@@ -10,6 +10,8 @@ I'm a Cyprus-based technology entrepreneur and investor. In 2005 I founded Serve
 
 Outside of tech, together with my wife I co-founded  [City Friends Club](https://cityfriends.club), an eco-charity, and [MadWay Rally](https://madwayrally.com), an adventure rally project.
 
+Also spelled: Aleksej Gubarev
+
 ## Focus
 
 - 🏥 Health tech & consumer apps — Palta portfolio
